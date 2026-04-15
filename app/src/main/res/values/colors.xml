@@ -1,0 +1,12 @@
+<resources>
+    <color name="purple_500">#6200EE</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="red">#F44336</color>      <!-- Material Red -->
+    <color name="orange">#FF9800</color>   <!-- Material Orange -->
+    <color name="blue">#2196F3</color>     <!-- Material Blue -->
+    <color name="green">#4CAF50</color>   <!-- Material Green -->
+    <color name="teal_700">#018786</color>
+
+
+</resources>

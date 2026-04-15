@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <Button
+        android:id="@+id/helpCallButton"
+        android:text="📞 Call Support"
+        android:textSize="20sp"
+        android:padding="16dp"
+        android:backgroundTint="#4CAF50"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <Button
+        android:id="@+id/btnPolice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Police" />
+
+    <Button
+        android:id="@+id/btnAmbulance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ambulance" />
+
+    <Button
+        android:id="@+id/btnBloodHelpline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Blood Helpline" />
+
+
+</LinearLayout>
